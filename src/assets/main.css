@@ -1,0 +1,139 @@
+/* ---------- Estilos globales ---------- */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: rgb(191, 214, 218);
+  color: #333;
+}
+
+/* ---------- Dashboard ---------- */
+.dashboard {
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* ---------- KPI Cards ---------- */
+.kpis {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+  
+}
+
+.kpis > * {
+  flex: 1 1 150px;
+  min-width: 120px;
+}
+
+.kpi-card {
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  font-weight: bold;
+  min-width: 120px;
+  transition: transform 0.2s ease;
+}
+
+.kpi-card:hover {
+  cursor: pointer;
+  transform: translateY(-3px);
+}
+
+.kpi-card .label {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.kpi-card .value {
+  font-size: 28px;
+}
+
+/* ---------- Charts ---------- */
+.charts {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.chart-container {
+  width: 100%;
+  height: 400px;
+  max-height: 600px;
+  background-color: #f2f2f2;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+  border-radius: 8px;
+}
+
+canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* ---------- Trades Table ---------- */
+.table-wrapper {
+  overflow-x: auto;
+  width: 100%;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+.trades-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.trades-table th,
+.trades-table td {
+  padding: 12px 15px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.trades-table thead {
+  background-color: #333;
+  color: white;
+}
+
+.trades-table tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.trades-table tbody tr:nth-child(even):hover,
+.trades-table tbody tr:nth-child(odd):hover {
+  background-color: #e0f0ff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.positive {
+  color: green;
+}
+
+.negative {
+  color: red;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 400px) {
+  .kpis {
+    flex-direction: column;
+    align-items: center;
+  }
+}
